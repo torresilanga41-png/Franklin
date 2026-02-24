@@ -1,0 +1,306 @@
+:root{
+	--couleurPrincipale:rgb(248,56,56);
+	--couleurSecondaire: rgb(253,70,51);
+	--blanc:rgb(251,252,255);
+	--noir:rgb(8,1,0)
+}
+*{
+	margin: 0;
+	padding: 0;
+}
+body{
+	font-family: 'inter';
+	background-color: white;
+}
+p{ 
+	color: black
+}
+.spacer{
+	height: 50px;
+}
+
+header{
+	background-color:black;
+    color:white;
+	border: 1px solid;
+	width: 100%;
+	margin: opx;
+	
+	
+}
+header h1{
+	text-transform: uppercase;
+	cursor: pointer;
+}
+.vintseptdecembre2024{
+	color:black;
+	box-sizing: content-box;
+	border-style: 1px;
+	margin-left: 50px;
+	margin-bottom: 130px;
+}
+.h2{
+	text-align: center;
+	margin-left: 70px;
+	margin-right: 80px;
+	margin-bottom: 160px;
+	
+}
+
+
+.h23{
+	border: 1px solid;
+	text-align: center;
+	margin-left: 400px;
+	margin-right: 60px;
+}
+
+
+.h24{
+	border: 1px solid;
+	text-align: center;
+	margin-left: 500px;
+	margin-right: 500px;
+}
+
+li{
+	margin-left: 80px;
+}
+
+main h2{
+	text-align: center;
+}
+
+.contenaire{
+	padding: 10px 5%;
+	padding-top: 20px;
+	margin-left: 30px;
+
+}
+
+.produit{
+	display: inline-block;
+	flex-direction: column;
+	border-radius: 15px;
+	margin-left: 5px;
+	margin-top: 4px;
+	padding-top: 0px;
+	padding-left: 0px;
+	margin-left: 20px;
+	
+}
+
+.seba{
+	
+	right: 5px;
+	height: 260px;
+	margin: 1px;
+}
+
+span{
+	text-align: center;
+	margin: 1px;
+}
+.btnc{
+	background-color: red;
+	border: 5px ;
+	text-align: center;
+	border-radius: 8px;
+	margin-left: 40px;
+}
+
+.btnc:hover{
+	background-color: green;
+	border: 2px solid green;
+}
+
+.moi{
+	background-color: red;
+}
+
+.moi:hover{
+	background-color: green;
+	border: 2px solid green;
+	
+}
+
+
+a:hover{
+	background-color: green;
+	border: 2px solid green;
+}
+.menu{
+	background-color: black;
+	color: white;
+	margin: 10px;
+	text-align: right;
+	margin-left: 2px;
+	margin-right: 2px;
+}
+a{
+	display: inline-flex;
+	font-weight: bold;
+	padding: 10px;
+	border-bottom: 2px solid white;
+	font-size: 30px;
+	color: white;
+	text-decoration: none;
+}
+
+
+section{
+	padding: 2%;
+}
+.contact{
+	margin-left:10px ;
+	margin: 10px;
+	display: inline-block;	
+}
+
+footer{
+	border-top: solid rgb(252, 255, 255);
+	text-align: center;
+	justify-content: center;
+	justify-items: center;
+	background-color: black;
+	color: white;
+}
+.bea{
+	gap: 20;
+	height: 50px;
+	margin-left: 100px;
+}
+
+span{	
+	margin-top: 10px;
+}
+
+.beatrice{
+	text-align: center;
+	margin-left: 200px;
+	margin-right: 200px;
+}
+
+.conteneur-principal{
+	display: flex;        
+	padding: 20px;   
+}
+
+.Floribert {
+	 width: 500px;           
+	background-color :slategray;
+	padding: 15px;
+	border: 1px solid;
+	color: white;
+	margin-left: 200px;
+		
+}
+
+.boutique{ 
+	width: 500px;
+	background-color: slategrey;
+	padding: 15px;
+	border: 1px solid ;
+	color: white;
+	margin-left: 18px;
+}
+
+.Apropos{
+	display: flex;
+	margin-left: 20px;
+	margin-bottom: 50px;
+}
+.boutique p {
+	color: whitesmoke;
+	font-size: 1.9rem;
+}
+
+.boutique h2 {
+	font-size: 2.5rem;
+
+}
+.Floribert p {
+	color: whitesmoke;
+	font-size: 1.9rem;
+
+}
+.Floribert h2 {
+	font-size: 2.5rem;
+	color: whitesmoke;
+}
+
+.contact{
+	margin-bottom: 200px;
+}
+
+input, button{
+	padding: 20px;
+}
+
+
+/*  Definition des animations */
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: 
+		translatey(30px);
+	}
+	
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Classe à applique aux elements que vous voulez animer */
+.animate-me {
+	opacity: 0; /* cache par defaut*/
+	transition: all 0.6s ease-out;
+}
+
+/* Classe qui sera ajoutee via javaScript */
+
+.is-visible {
+	animation: fadelnUp 0.8s forwards;
+}
+
+/* petit effet de supvol pour vos chaussures/vetements */
+.image-item:hover {
+	transform: scale(1.05);
+	transition: transform 0.3s ease;
+	cursor: pointer;
+}
+.btn{
+	text-align: right;
+	font-display: inherit;
+	margin-left: 900px;
+	margin-top: 0;
+
+}
+
+
+
+.btn :hover{
+	background-color: green;
+	border: 2px solid green;
+}
+
+
+.espe{
+	margin: 0;
+	margin-bottom: 0;
+}
+
+.espe :hover{
+	background-color: green;
+	border: 2px solid green;
+}
+.service{
+	width: 600px;
+	margin-left: 30%;
+	margin-bottom: 100px;
+}
+.service h2{
+	text-align: center;
+	margin-bottom: 20px;
+}
